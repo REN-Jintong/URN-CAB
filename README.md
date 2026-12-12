@@ -12,8 +12,8 @@ Totally 295 instances in 12 diffirent sets, including 5 sets with theoretically 
   
 ------------------------------------------------------------------------
 Source Code:
-The manuscript is accepted by EJOR. 
-The source code of the proposed algorithm will be publish in several weeks.
+The manuscript has been accepted by EJOR. 
+The source code of the proposed algorithm is being prepared.
 
 ------------------------------------------------------------------------
 Solution certicates:
